@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMDb</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <!-- Google fonts CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Iceberg&family=Libertinus+Math&family=Libertinus+Mono&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lilita+One&family=New+Rocker&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Flat icon -->
+    <link href="/your-path-to-uicons/css/uicons-[your-style].css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="https://upload.wikimedia.org/wikipedia/commons/6/69/IMDB_Logo_2016.svg"
+        type="image/x-icon">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="main-container fw-bold">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary py-0">
+            <div id="real-nav" class="container-fluid bg-dark py-1">
+                <a class="navbar-brand" href="#"> <img class="rounded" width="70px" height="40px" src="./media/logo.jpg"
+                        alt=""> </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item dropdown fw-bolder">
+                            <a class="nav-link dropdown-toggle text-light px-4" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Menu
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <form class="d-flex" role="search">
+
+
+                            <div id="white-space" class="position-relative">
+                                <input type="search" class="form-control pe-5" placeholder="Search..."
+                                    aria-label="Search" />
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="black"
+                                    class="position-absolute top-50 end-0 translate-middle-y me-3" viewBox="0 0 16 16">
+                                    <path
+                                        d="M11.742 10.344a6.5 6.5 0 1 0-1.398 1.398l3.85 3.85a1 1 0 0 0 1.414-1.414l-3.85-3.85zM6.5 11a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z" />
+                                </svg>
+                            </div>
+
+                        </form>
+                        <li class="nav-item">
+                            <a class="nav-link active fw-bolder text-light px-4" aria-current="page" href="#">IMDB<span
+                                    style="color: rgb(0, 162, 255);">Pro</span></a>
+                        </li>
+                        <li>
+                            <div class="text-secondary pt-2">|</div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active fw-bolder text-light px-4" aria-current="page" href="#"> <i
+                                    class="fa-solid fa-plus"></i> Watchlist</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active fw-bolder text-light" aria-current="page" href="#">Sign in</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Advertisement -->
+    <div class="advertisement">
+        <div class="adv-image d-flex justify-content-center align-items-center pt-4">
+            <a href=""><img src="https://m.media-amazon.com/images/I/51jEwvlO3dL.jpg" alt=""></a>
+        </div>
+        <p id="adv-descreption" class="text-light">Sponsored<i class="fa-solid fa-circle-info"></i></p>
+    </div>
+
+
+    <!-- Video carousel -->
+    <div class="container1">
+        <div class="container d-flex py-5">
+            <div id="carouselExampleCaptions" class="carousel slide">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img id="label-image-main" src="https://thecollision.org/wp-content/uploads/2022/10/2.jpg"
+                            class="d-block w-100" alt="...">
+                        <div class="carousel-caption d-none d-md-block">
+                            <a href=""><img id="label-image" src="./media/lotr.png" alt=""></a>
+                            <a href=""><i class="fa-solid fa-circle-play"></i></a>
+                            <h1 class="fw-bold" style="color: gold;">Rings Of Power</h1>
+                            <p>This series brings to screens for the very first time the heroic legends of the fabled
+                                Second
+                                Age of Middle-earth's history.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img id="label-image-main" src="https://njitvector.com/wp-content/uploads/2022/04/batman1.jpeg"
+                            class="d-block w-100" alt="...">
+                        <div class="carousel-caption d-none d-md-block">
+                            <a href=""><img id="label-image" src="./media/batman.png" alt=""></a>
+                            <a href=""><i class="fa-solid fa-circle-play"></i></a>
+                            <h1 class="fw-bold" style="color: gold;">The Batman</h1>
+                            <p>Batman is called to intervene when the mayor of Gotham City is murdered. Soon, his
+                                investigation leads him to uncover a web of corruption.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img id="label-image-main"
+                            src="https://m.media-amazon.com/images/S/pv-target-images/9ec9c42f198a18bf33438f0bcc21a6b5b862914ee462be426f4ad7811120c461.jpg"
+                            class="d-block w-100" alt="...">
+                        <div class="carousel-caption d-none d-md-block">
+                            <a href=""><img id="label-image" src="./media/the creator.png" alt=""></a>
+                            <a href=""><i class="fa-solid fa-circle-play"></i></a>
+                            <h1 class="fw-bold" style="color: gold;">The Creator</h1>
+                            <p>As a future war between the human race and artificial intelligence rages on, ex-special
+                                forces agent Joshua is recruited to hunt down and kill the Creator, the elusive
+                                architect of
+                                advanced AI.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+            <!-- Cards in block -->
+            <div class="cards-block px-5">
+                <h5 class="fw-bold" style="color: gold;">Up Next</h5>
+
+                <!-- Card 1 -->
+                <div class="card mb-3 mt-3 bg-dark" style="width: 400px; height: 150px;">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img id="threesmallimages"
+                                src="https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/gotposterbig.png"
+                                class="img-fluid rounded-start" alt="...">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="card-body">
+                                <p><a href=""><i class="fa-solid fa-circle-play text-warning"></i></a>
+                                    <span style="color: lightgrey;">2:30</span>
+                                </p>
+                                <h6 class="text-light">Game of Thrones</h6>
+                                <span style="color: rgb(197, 196, 196);">Watch the GOT trailer!</span>
+                                <p>
+                                    <i class="fa-solid fa-thumbs-up text-light"></i>
+                                    <span style="color: rgb(255, 255, 255); font-size: small;">1.6M</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card mb-3 bg-dark" style="width: 400px; height: 150px;">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img id="threesmallimages"
+                                src="https://m.media-amazon.com/images/M/MV5BOGM0NGY3ZmItOGE2ZC00OWIxLTk0N2EtZWY4Yzg3ZDlhNGI3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                                class="img-fluid rounded-start" alt="...">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="card-body">
+                                <p><a href=""><i class="fa-solid fa-circle-play text-warning"></i></a>
+                                    <span style="color: lightgrey;">2:30</span>
+                                </p>
+                                <h6 class="text-light">The Peaky Blinders</h6>
+                                <span style="color: rgb(171, 171, 171);">Watch the trailer!</span>
+                                <p>
+                                    <i class="fa-solid fa-thumbs-up text-light"></i>
+                                    <span style="color: rgb(255, 255, 255); font-size: small;">3M</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card mb-3 bg-dark" style="width: 400px; height: 150px;">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img id="threesmallimages"
+                                src="https://upload.wikimedia.org/wikipedia/en/8/81/ShawshankRedemptionMoviePoster.jpg"
+                                class="img-fluid rounded-start" alt="...">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="card-body">
+                                <p><a href=""><i class="fa-solid fa-circle-play text-warning"></i></a>
+                                    <span style="color: lightgrey;">1:36</span>
+                                </p>
+                                <h6 class="text-light">The Shawshank Redemption</h6>
+                                <span style="color: rgb(184, 184, 184);">Watch trailer!</span>
+                                <p>
+                                    <i class="fa-solid fa-thumbs-up text-light"></i>
+                                    <span style="color: rgb(255, 255, 255); font-size: small;">4.2M</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Browse trailers -->
+                <div class="mt-5">
+                    <a id="browsetrailers" class="text-decoration-none" href="">
+                        <h5 class="fw-bolder">Browse trailers > </h5>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+        </div>
+
+
+        <div class="container py-5">
+            <!-- What to watch -->
+            <div class="what-to-watch-side d-flex">
+                <h2 class="fw-bold text-warning">What to watch</h2>
+                <a id="recommendation" class="text-decoration-none pt-1" href="">Get more recommdendations</a>
+            </div>
+            <div class="what-to-watch d-flex pt-4">
+                <div id="small-bar"></div>
+                <div class="ps-2">
+                    <h4 class="text-light fw-bold">Top Pics > </h4>
+                </div>
+            </div>
+
+            <a class="text-decoration-none pt-4" href="">Sign in</a>
+
+            <!-- carousal card -->
+
+            <div id="streamingCarousel" class="carousel slide mt-5" data-bs-ride="carousel">
+                <div class="carousel-inner">
+
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="d-flex gap-4 justify-content-center">
+                            <div class="card text-white bg-dark" style="width: 12rem;">
+                                <img src="https://m.media-amazon.com/images/M/MV5BOGMwZGJiM2EtMzEwZC00YTYzLWIxNzYtMmJmZWNlZjgxZTMwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                                    class="card-img-top" alt="...">
+                                <div class="card-body bg-dark">
+                                    <p class="text-light">⭐ 7.6</p>
+                                    <h5 class="card-title text-light">1. Superman</h5>
+                                    <div id="watchlist-button">
+                                        <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                            Watchlist</a>
+                                    </div>
+                                    <div id="trailer-button">
+                                        <a class="text-decoration-none fw-bold text-light" href=""><i
+                                                class="fa-solid fa-play"></i>
+                                            Trailer</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card text-white bg-dark" style="width: 12rem;">
+                                <img src="https://upload.wikimedia.org/wikipedia/en/thumb/c/c2/Untamed_%28miniseries%29.jpg/250px-Untamed_%28miniseries%29.jpg"
+                                    class="card-img-top" alt="...">
+                                <div class="card-body bg-dark">
+                                    <p class="text-light">⭐ 7.3</p>
+                                    <h5 class="card-title text-light">2. Untamed</h5>
+                                    <div id="watchlist-button">
+                                        <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                            Watchlist</a>
+                                    </div>
+                                    <div id="trailer-button">
+                                        <a class="text-decoration-none fw-bold text-light" href=""><i
+                                                class="fa-solid fa-play"></i>
+                                            Trailer</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card text-white bg-dark" style="width: 12rem;">
+                                <img src="https://m.media-amazon.com/images/M/MV5BMzgxNzUwZTctMzliNi00MDUwLWE4YzctNjgwMDE2OWQwNzMxXkEyXkFqcGc@._V1_.jpg"
+                                    class="card-img-top" alt="...">
+                                <div class="card-body bg-dark">
+                                    <p class="text-light">⭐ 9.1</p>
+                                    <h5 class="card-title text-light">3. Dexter</h5>
+                                    <div id="watchlist-button">
+                                        <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                            Watchlist</a>
+                                    </div>
+                                    <div id="trailer-button">
+                                        <a class="text-decoration-none fw-bold text-light" href=""><i
+                                                class="fa-solid fa-play"></i>
+                                            Trailer</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card text-white bg-dark" style="width: 12rem;">
+                                <img src="https://m.media-amazon.com/images/M/MV5BMTUxMzQyNjA5MF5BMl5BanBnXkFtZTYwOTU2NTY3._V1_FMjpg_UX1000_.jpg"
+                                    class="card-img-top" alt="...">
+                                <div class="card-body bg-dark">
+                                    <p class="text-light">⭐ 7.8</p>
+                                    <h5 class="card-title text-light">4. Green Mile</h5>
+                                    <div id="watchlist-button">
+                                        <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                            Watchlist</a>
+                                    </div>
+                                    <div id="trailer-button">
+                                        <a class="text-decoration-none fw-bold text-light" href=""><i
+                                                class="fa-solid fa-play"></i>
+                                            Trailer</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card text-white bg-dark" style="width: 12rem;">
+                                <img src="https://m.media-amazon.com/images/M/MV5BZTYwYjJhNzYtY2ZiZS00ZmYxLWJkZjctYjRlNGIxYjI3ZTU0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                                    class="card-img-top" alt="...">
+                                <div class="card-body bg-dark">
+                                    <p class="text-light">⭐ 7.9</p>
+                                    <h5 class="card-title text-light">5. F1: The Movie</h5>
+                                    <div id="watchlist-button">
+                                        <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                            Watchlist</a>
+                                    </div>
+                                    <div id="trailer-button">
+                                        <a class="text-decoration-none fw-bold text-light" href=""><i
+                                                class="fa-solid fa-play"></i>
+                                            Trailer</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item active">
+                        <div class="d-flex gap-4 justify-content-center">
+                            <div class="card text-white bg-dark" style="width: 12rem;">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv36V3mh-jS1la0QAcNGlWglTc5_ZJsNz_Sg&s"
+                                    class="card-img-top" alt="...">
+                                <div class="card-body bg-dark">
+                                    <p class="text-light">⭐ 7.7</p>
+                                    <h5 class="card-title text-light">6. Ballard</h5>
+                                    <div id="watchlist-button">
+                                        <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                            Watchlist</a>
+                                    </div>
+                                    <div id="trailer-button">
+                                        <a class="text-decoration-none fw-bold text-light" href=""><i
+                                                class="fa-solid fa-play"></i>
+                                            Trailer</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card text-white bg-dark" style="width: 12rem;">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDZ35ZtMalXPpw-jD69t4BHLI3YEIFZglkyw&s"
+                                    class="card-img-top" alt="...">
+                                <div class="card-body bg-dark">
+                                    <p class="text-light">⭐ 7.7</p>
+                                    <h5 class="card-title text-light">7. Sinners</h5>
+                                    <div id="watchlist-button">
+                                        <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                            Watchlist</a>
+                                    </div>
+                                    <div id="trailer-button">
+                                        <a class="text-decoration-none fw-bold text-light" href=""><i
+                                                class="fa-solid fa-play"></i>
+                                            Trailer</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card text-white bg-dark" style="width: 12rem;">
+                                <img src="https://lumiere-a.akamaihd.net/v1/images/p_20cs_theamateur_poster_nowstreaming_f100e8f2.jpeg"
+                                    class="card-img-top" alt="...">
+                                <div class="card-body bg-dark">
+                                    <p class="text-light">⭐ 6.5</p>
+                                    <h5 class="card-title text-light">8. The Armature</h5>
+                                    <div id="watchlist-button">
+                                        <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                            Watchlist</a>
+                                    </div>
+                                    <div id="trailer-button">
+                                        <a class="text-decoration-none fw-bold text-light" href=""><i
+                                                class="fa-solid fa-play"></i>
+                                            Trailer</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card text-white bg-dark" style="width: 12rem;">
+                                <img src="https://m.media-amazon.com/images/M/MV5BOTgyOGQ1NDItNGU3Ny00MjU3LTg2YWEtNmEyYjBiMjI1Y2M5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                                    class="card-img-top" alt="...">
+                                <div class="card-body bg-dark">
+                                    <p class="text-light">⭐ 8.2</p>
+                                    <h5 class="card-title text-light">9. Fight Club</h5>
+                                    <div id="watchlist-button">
+                                        <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                            Watchlist</a>
+                                    </div>
+                                    <div id="trailer-button">
+                                        <a class="text-decoration-none fw-bold text-light" href=""><i
+                                                class="fa-solid fa-play"></i>
+                                            Trailer</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card text-white bg-dark" style="width: 12rem;">
+                                <img src="https://upload.wikimedia.org/wikipedia/en/8/80/How_To_Train_Your_Dragon_2025_Poster.jpg"
+                                    class="card-img-top" alt="...">
+                                <div class="card-body bg-dark">
+                                    <p class="text-light">⭐ 7.9</p>
+                                    <h5 class="card-title text-light">10. How to Train Your Dragon</h5>
+                                    <div id="watchlist-button">
+                                        <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                            Watchlist</a>
+                                    </div>
+                                    <div id="trailer-button">
+                                        <a class="text-decoration-none fw-bold text-light" href=""><i
+                                                class="fa-solid fa-play"></i>
+                                            Trailer</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#streamingCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#streamingCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+
+
+        </div>
+
+
+
+        <!-- Fan Favourite -->
+        <div class="container py-5 d-flex">
+            <div id="small-bar"></div>
+            <div>
+                <h4 class="text-light fw-bold ps-2">Fan Favourites > </h4>
+                <p class="text-light">This week's top TV and movies</p>
+            </div>
+        </div>
+
+
+        <!-- carousal card -->
+
+        <div id="fanFavouritesCarousel" class="carousel slide mt-5 pb-5" data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="d-flex gap-4 justify-content-center">
+                        <div class="card text-white bg-dark" style="width: 12rem;">
+                            <img src="https://www.yashrajfilms.com/images/default-source/news1/saiyaara-poster.jpeg?sfvrsn=254cdecc_1"
+                                class="card-img-top" alt="...">
+                            <div class="card-body bg-dark">
+                                <p class="text-light">⭐ 7.6</p>
+                                <h5 class="card-title text-light">1. Saiyaara</h5>
+                                <div id="watchlist-button">
+                                    <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                        Watchlist</a>
+                                </div>
+                                <div id="trailer-button">
+                                    <a class="text-decoration-none fw-bold text-light" href=""><i
+                                            class="fa-solid fa-play"></i>
+                                        Trailer</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card text-white bg-dark" style="width: 12rem;">
+                            <img src="https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body bg-dark">
+                                <p class="text-light">⭐ 7.3</p>
+                                <h5 class="card-title text-light">2. Inception</h5>
+                                <div id="watchlist-button">
+                                    <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                        Watchlist</a>
+                                </div>
+                                <div id="trailer-button">
+                                    <a class="text-decoration-none fw-bold text-light" href=""><i
+                                            class="fa-solid fa-play"></i>
+                                        Trailer</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card text-white bg-dark" style="width: 12rem;">
+                            <img src="https://m.media-amazon.com/images/M/MV5BMGEwMDFmNGMtZmY2OS00OWJlLWFiMjQtYjg1NzFmYjcwNmVkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body bg-dark">
+                                <p class="text-light">⭐ 9.1</p>
+                                <h5 class="card-title text-light">3. Tanvi: The Great</h5>
+                                <div id="watchlist-button">
+                                    <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                        Watchlist</a>
+                                </div>
+                                <div id="trailer-button">
+                                    <a class="text-decoration-none fw-bold text-light" href=""><i
+                                            class="fa-solid fa-play"></i>
+                                        Trailer</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card text-white bg-dark" style="width: 12rem;">
+                            <img src="https://m.media-amazon.com/images/M/MV5BOGMwZGJiM2EtMzEwZC00YTYzLWIxNzYtMmJmZWNlZjgxZTMwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body bg-dark">
+                                <p class="text-light">⭐ 7.8</p>
+                                <h5 class="card-title text-light">4. Superman</h5>
+                                <div id="watchlist-button">
+                                    <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                        Watchlist</a>
+                                </div>
+                                <div id="trailer-button">
+                                    <a class="text-decoration-none fw-bold text-light" href=""><i
+                                            class="fa-solid fa-play"></i>
+                                        Trailer</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card text-white bg-dark" style="width: 12rem;">
+                            <img src="https://m.media-amazon.com/images/M/MV5BZTYwYjJhNzYtY2ZiZS00ZmYxLWJkZjctYjRlNGIxYjI3ZTU0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body bg-dark">
+                                <p class="text-light">⭐ 7.9</p>
+                                <h5 class="card-title text-light">5. F1: The Movie</h5>
+                                <div id="watchlist-button">
+                                    <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                        Watchlist</a>
+                                </div>
+                                <div id="trailer-button">
+                                    <a class="text-decoration-none fw-bold text-light" href=""><i
+                                            class="fa-solid fa-play"></i>
+                                        Trailer</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item active">
+                    <div class="d-flex gap-4 justify-content-center">
+                        <div class="card text-white bg-dark" style="width: 12rem;">
+                            <img src="https://m.media-amazon.com/images/M/MV5BYWEzYjQ5ZjMtNTE0Yi00NWZkLThlZWYtZjMyZmFmYTlhZjg1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body bg-dark">
+                                <p class="text-light">⭐ 7.7</p>
+                                <h5 class="card-title text-light">6. Ronth</h5>
+                                <div id="watchlist-button">
+                                    <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                        Watchlist</a>
+                                </div>
+                                <div id="trailer-button">
+                                    <a class="text-decoration-none fw-bold text-light" href=""><i
+                                            class="fa-solid fa-play"></i>
+                                        Trailer</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card text-white bg-dark" style="width: 12rem;">
+                            <img src="https://m.media-amazon.com/images/M/MV5BYTU3ZDVhNmMtMDVlNC00MDc0LTgwNDMtYWE5MTI2ZGI4YWIwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body bg-dark">
+                                <p class="text-light">⭐ 7.7</p>
+                                <h5 class="card-title text-light">7. Squid Game</h5>
+                                <div id="watchlist-button">
+                                    <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                        Watchlist</a>
+                                </div>
+                                <div id="trailer-button">
+                                    <a class="text-decoration-none fw-bold text-light" href=""><i
+                                            class="fa-solid fa-play"></i>
+                                        Trailer</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card text-white bg-dark" style="width: 12rem;">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/f/f6/Ballerina_%282025_film%29_poster.jpg/250px-Ballerina_%282025_film%29_poster.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body bg-dark">
+                                <p class="text-light">⭐ 6.5</p>
+                                <h5 class="card-title text-light">8. Ballerina</h5>
+                                <div id="watchlist-button">
+                                    <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                        Watchlist</a>
+                                </div>
+                                <div id="trailer-button">
+                                    <a class="text-decoration-none fw-bold text-light" href=""><i
+                                            class="fa-solid fa-play"></i>
+                                        Trailer</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card text-white bg-dark" style="width: 12rem;">
+                            <img src="https://m.media-amazon.com/images/M/MV5BMTk5ODk1NDkxMF5BMl5BanBnXkFtZTcwNTA5OTY0OQ@@._V1_FMjpg_UX1000_.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body bg-dark">
+                                <p class="text-light">⭐ 8.2</p>
+                                <h5 class="card-title text-light">9. Man of Steel</h5>
+                                <div id="watchlist-button">
+                                    <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                        Watchlist</a>
+                                </div>
+                                <div id="trailer-button">
+                                    <a class="text-decoration-none fw-bold text-light" href=""><i
+                                            class="fa-solid fa-play"></i>
+                                        Trailer</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card text-white bg-dark" style="width: 12rem;">
+                            <img src="https://m.media-amazon.com/images/M/MV5BZjliODY5MzQtMmViZC00MTZmLWFhMWMtMjMwM2I3OGY1MTRiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body bg-dark">
+                                <p class="text-light">⭐ 7.9</p>
+                                <h5 class="card-title text-light">10. Attack On Titan</h5>
+                                <div id="watchlist-button">
+                                    <a class="text-decoration-none fw-bold" href=""><i class="fa-solid fa-plus"></i>
+                                        Watchlist</a>
+                                </div>
+                                <div id="trailer-button">
+                                    <a class="text-decoration-none fw-bold text-light" href=""><i
+                                            class="fa-solid fa-play"></i>
+                                        Trailer</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#fanFavouritesCarousel"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#fanFavouritesCarousel"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+
+
+        <!-- San Diego -->
+        <div id="san-container" class="container d-flex py-5">
+            <div class="san-image">
+                <img id="san-image1"
+                    src="https://ageofthenerd.com/wp-content/uploads/2024/07/IMDboat-2024-graphic-660x330.jpg" alt="">
+            </div>
+
+            <div class="san-para pt-2 d-flex ps-4">
+                <div id="small-bar"></div>
+                <div>
+                    <a id="comicon" class="text-decoration-none" href="">
+                        <h4 class="text-light fw-bold ps-2">IMDB at San Diego Comic-Con > </h4>
+                    </a>
+                    <p class="text-light">Discover 'Tron: Ares,' "Outlander: Blood of My Blood," "Peacemaker," and more
+                        <br> fan favorites in our SDCC coverage.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- Top Celebrities -->
+        <div class="container pt-5 d-flex">
+            <div id="small-bar"></div>
+            <div>
+                <h4 class="text-light fw-bold ps-2">Most popular Celebrities > </h4>
+                <p class="text-warning">Top Rising</p>
+            </div>
+        </div>
+
+        <!-- Top celebrity carousal -->
+        <div id="topcelebrityCarousel" class="carousel slide pb-5" data-bs-ride="carousel">
+
+            <div class="carousel-inner py-5">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="d-flex gap-4 justify-content-center">
+                        <div class="card-2">
+                            <div class="card-2">
+                            <a href="">
+                                <img src="https://ew.com/thmb/P4FwTJOMcXA2TxZ69SQDxibzEEw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/gettyimages-1165177751-2000-d105ca4fa12c49efae54bba6cac13822.jpg"
+                                    class="rounded-circle" alt="...">
+                            </a>
+                            <h6 class="text-light text-center pt-4">Brad Pitt</h6>
+                        </div>
+                        </div>
+                        <div class="card-2">
+                            <a href="">
+                                <img src="https://variety.com/wp-content/uploads/2022/10/GettyImages-1425962190-e1664987389989.jpg?w=1000&h=667&crop=1"
+                                    class="rounded-circle" alt="...">
+                            </a>
+                            <h6 class="text-light text-center pt-4">Christian Bale</h6>
+                        </div>
+                        <div class="card-2">
+                            <a href="">
+                                <img src="https://deadline.com/wp-content/uploads/2024/12/Christopher-Nolan.jpg?w=681&h=383&crop=1"
+                                    class="rounded-circle" alt="...">
+                            </a>
+                            <h6 class="text-light text-center pt-4">Christopher Nolan</h6>
+                        </div>
+                        <div class="card-2">
+                            <a href="">
+                                <img src="https://static.independent.co.uk/s3fs-public/thumbnails/image/2017/04/26/14/zoe-saldana.jpg"
+                                    class="rounded-circle" alt="...">
+                            </a>
+                            <h6 class="text-light text-center pt-4">Zoe Zaldana</h6>
+                        </div>
+                        <div class="card-2">
+                            <a href="">
+                                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgD9p9zpAQqwzxUmI2F0KOyfUeBQAijva632IKg5HJilkZRtFBK_GUMKd4kuldTtmeAeTaJwYtTArTEnhzfkLXglQ4C-Odi3PFbbX4XmthbHK3095MKarkvRFnhtiN-a45aR35GQ46tkLoS-5JL60TCUScGBKXhDT3aSwkqf2vY_2E384fwX46cEEByK8Hk/s891/BeautyPlusMe_20180919220656_save-002.jpg"
+                                    class="rounded-circle" alt="...">
+                            </a>
+                            <h6 class="text-light text-center pt-4">Sharukh Khan</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item active">
+                    <div class="d-flex gap-4 justify-content-center">
+                        <div class="card-2">
+                            <a href="">
+                                <img src="https://img.asmedia.epimg.net/resizer/v2/DPIV7B2JIZNRHEMDXMEGFIBJHM.jpg?auth=857f3efac417c79c27cebebbda58f6d885889e78e738a543abba7f2659362d05&width=640&height=360&focal=2550%2C1070"
+                                    class="rounded-circle" alt="...">
+                            </a>
+                            <h6 class="text-light text-center pt-4">Jennifer Lopez</h6>
+                        </div>
+                        <div class="card-2">
+                            <a href="">
+                                <a href="">
+                                    <img src="https://hips.hearstapps.com/hmg-prod/images/tom-cruise-attends-the-australian-premiere-of-mission-news-photo-1723493931.jpg"
+                                        class="rounded-circle" alt="...">
+                                </a>
+                            </a>
+                            <h6 class="text-light text-center pt-4">Tom Cruise</h6>
+                        </div>
+                        <div class="card-2">
+                            <a href="">
+                                <img src="https://ca-times.brightspotcdn.com/dims4/default/31f0da9/2147483647/strip/true/crop/2836x2000+0+0/resize/1200x846!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fdc%2F61%2Fc19d543f43a8b6634e43ae19d377%2Ffilm-superman-11403.jpg"
+                                    class="rounded-circle" alt="...">
+                            </a>
+                            <h6 class="text-light text-center pt-4">Henry Caill</h6>
+                        </div>
+                        <div class="card-2">
+                            <img src="https://m.media-amazon.com/images/M/MV5BMTM3OTUwMDYwNl5BMl5BanBnXkFtZTcwNTUyNzc3Nw@@._V1_.jpg"
+                                class="rounded-circle" alt="...">
+                            <h6 class="text-light text-center pt-4">Scarlett Johansson</h6>
+                        </div>
+                        <div class="card-2">
+                            <a href="">
+                                <img src="https://media.glamour.com/photos/674de951e3207eff7c778ed4/master/w_2560%2Cc_limit/GettyImages-2177695508.jpg"
+                                    class="rounded-circle" alt="...">
+                            </a>
+                            <h6 class="text-light text-center pt-4">Sabrina Carpenter</h6>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#topcelebrityCarousel"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#topcelebrityCarousel"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+
+
+
+        <!-- Top Celebrities -->
+        <div class="container pt-5 d-flex">
+            <div id="small-bar"></div>
+            <div>
+                <h4 class="text-light fw-bold ps-2">Top Box Office Us > </h4>
+                <p class="text-secondary">Weekend of July 18-20</p>
+            </div>
+        </div>
+
+        <!-- Box office list -->
+         <div id="box-container" class="container py-5 ">
+            <div class="box-office-list d-flex">
+                <div class="unnecassary">
+                    <p class="text-light fw-bold">1</p>
+                    <div id="box-office-list-bar"></div>
+                    <i class="fa-solid fa-book-bookmark text-light fs-4 ps-1"></i>
+                </div>
+                <div class="box-office-movie ps-2">
+                    <p class="text-light fs-5">Superman <br> <span class="text-secondary fs-6">$58M</span></p>
+                    <!-- <p id="millions">$58M</p> -->
+                </div>
+
+            </div>
+         </div>
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+</body>
+
+<!-- Javascript CDN Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>

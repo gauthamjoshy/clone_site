@@ -1,0 +1,159 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+*{
+    font-family: "Roboto", sans-serif;
+}
+ #white-space {
+    width: 650px;
+  }
+#real-nav{
+    padding-left: 150px;
+}
+.advertisement{
+    width: screen;
+    height: 300px;
+    background-color: black;
+}
+.adv-image{
+    position: relative;
+}
+#adv-descreption{
+    padding-left: 1175px;
+    font-size: small;
+}
+
+/* Vedio carousel */
+.container1{
+    background-color: black;
+}
+.carousel-inner img {
+    height: 550px; 
+    object-fit: cover; 
+}
+#label-image{
+    height: 150px;
+    border-radius: 20px;
+    /* display: flex;
+    justify-content: left; */
+    /* margin-right: 320px; */
+    /* margin-right: 750px; */
+}
+#label-image-main{
+    border-radius: 20px;
+}
+.carousel-caption > a:hover{
+    color: gold;
+}
+.carousel-caption > a > i{
+    font-size: 80px;
+}
+
+/* Cards in block */
+#threesmallimages{
+    height: 150px;
+    width: 120px;
+}
+
+/* browse trailers */
+#browsetrailers:hover{
+    color: gold;
+}
+#browsetrailers > h5{
+    margin-top: 40px;
+    
+}
+
+/* What to watch */
+#recommendation{
+    padding-left: 820px;
+
+}
+#small-bar{
+    width: 4px;
+    height: 27px;
+    background-color: gold;
+    border-radius: 10px;
+}
+
+/* carousal card */
+#carouselExample img{
+    height: 300px;
+}
+#watchlist-button{
+    margin-top: 20px;
+    background-color: rgb(55, 55, 55);
+    width: 150px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+#watchlist-button:hover{
+    background-color: rgb(79, 79, 156);
+}
+#trailer-button{
+    margin-top: 20px;
+    background-color: rgb(55, 55, 55);
+    width: 100px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 30px;
+    border-radius: 20px;
+}
+#trailer-button:hover{
+    background-color: gray;
+}
+
+.card-body{
+    height:215px;
+}
+.card img {
+  height: 325px;
+  object-fit: cover;
+}
+
+/* San Diego */
+#san-image1{
+    width: 400px;
+    height: 250px;
+    border-radius: 20px;
+}
+#san-container{
+    padding-bottom: 1150px;
+}
+
+/* Top celebrity carousal */
+.card-2{
+    height: 300px;
+}
+.card-2 img{
+    height: 250px;
+    width: 250px;
+    object-fit: cover;
+}
+
+/* Box office list */
+#box-office-list-bar{
+    width: 2px;
+    height: 25px;
+    background-color: gold;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+/* #millions{
+    margin-bottom: 50px;
+} */
+
+/* .box-office-list{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+} */
+.unnecassary{
+    display: flex;
+}
